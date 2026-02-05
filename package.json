@@ -1,0 +1,17 @@
+{
+  "name": "qr-code-cli",
+  "module": "index.ts",
+  "type": "module",
+  "bin": {
+    "qrc": "index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
